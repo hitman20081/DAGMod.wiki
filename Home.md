@@ -1,16 +1,40 @@
-# Welcome to DAGMod
+# Welcome to the DAGMod Wiki
 
-DAGMod is a Fantasy RPG mod for Minecraft Fabric 1.21.x that transforms your gameplay experience with races, classes, unique abilities, an immersive quest system, and epic adventures through dungeons and boss battles.
+This documentation provides a comprehensive overview of the features, mechanics, and content available in DAGMod.
+
+## Navigation
+
+*   [Classes](/classes/overview)
+*   [Items](/items/overview)
+*   [Races](/races/overview)
+*   [Bosses & Dungeons](/bosses_dungeons)
+*   [Getting Started](/getting_started)
+*   [Progression](/progression)
+*   [Quests](/quests)
+
+---
 
 ## What is DAGMod
 
 Choose your destiny by selecting from four distinct races and three powerful classes. Each combination unlocks unique synergies and abilities, allowing you to forge your own path through the world of Minecraft. Progress through 50 levels, master powerful abilities, explore procedurally generated dungeons, and face legendary bosses!
 
-Current Version v1.4.4-beta (October 2025)
+Current Version v1.5.3-beta (January 2025)
 
 ---
 
-## 🎮 What's New in v1.4.4-beta
+## 🎮 What's New in v1.5.3-beta
+
+### Critical Quest Progression Fix!
+
+✅ **Quest Progression Blocker Fixed** - Players can no longer get stuck at level 20 unable to progress
+✅ **Quest Book Upgrade Info** - Quest Block now shows which chain unlocks the next quest book tier
+✅ **Circular Dependency Resolved** - Final chain quests no longer require the tier they unlock
+
+v1.5.3-beta fixes the game-breaking quest progression wall and improves quest information display!
+
+---
+
+## Features from v1.4.4-beta - 11 New Class Abilities!
 
 ### 11 New Class Abilities!
 
@@ -112,106 +136,4 @@ Face the Bone Realm Boss hierarchy
 
 ## Getting Started
 
-Ready to begin your adventure? Read the [Getting Started Guide](<./GETTING_STARTED.md>) for your first steps in DAGMod!
-
----
-
-## Progression Tips
-
-### Early Game (Levels 1-10)
-- Focus on mining and basic quests for steady XP
-- Choose your race and class at the Hall of Champions
-- Start the Novice quest tier
-- Explore to find Bone Dungeons
-
-### Mid-Game (Levels 10-25)
-- Combat becomes more rewarding
-- Unlock Apprentice quests (level 5) and Expert quests (level 15)
-- Begin your race-specific quest chain
-- Master your class abilities
-
-### Late Game (Levels 25-40)
-- Master tier quests provide huge XP rewards (2500 XP each)
-- Complete your epic race quest chain
-- Challenge the Skeleton King boss
-- Collect full custom armor sets
-
-### End Game (Levels 40-50)
-- Boss fights and difficult content
-- Complete all 64 quests
-- Max out all stat bonuses (+5 hearts, +2.5 attack, +5 armor)
-
----
-
-## Commands
-
-- `dagmod info` - View your current race, class, level, XP, and stats
-- `dagmod` - View available commands
-
----
-
-## Wiki Navigation
-
-### Character Creation
-- [Races](<./RACES/OVERVIEW.md>) - Detailed information about each race and their bonuses
-- [Classes](<./CLASSES/OVERVIEW.md>) - Class abilities, playstyles, and the 11 new abilities
-- [Synergies](<./SYNERGIES.md>) - All race-class combination bonuses
-
-### Gameplay Systems
-- [Progression](<./PROGRESSION.md>) - Leveling system, XP sources, stat bonuses
-- [Quests](<./QUESTS.md>) - Quest system guide, 4 tiers, 40 race-specific quests
-- [Abilities](<./ITEMS/CLASS_ABILITIES/OVERVIEW.md>) - Complete guide to all class abilities
-- [Items](<./ITEMS/OVERVIEW.md>) - Complete item catalog including ability items and consumables
-
-### World Content
-- [Dungeons](<./BOSSES_DUNGEONS.md>) - Bone Dungeon generation and loot
-- [Bosses](<./BOSSES_DUNGEONS.md>) - Skeleton King hierarchy and boss mechanics
-- [Crafting](<./ITEMS/CRAFTING_MATERIALS.md>) - Custom recipes and materials
-
-### Setup
-- [Installation](<./INSTALLATION.md>) - How to install and configure DAGMod
-
----
-
-## Technical Information
-
-- Platform Minecraft Fabric 1.21.x
-- Current Version v1.4.4-beta
-- GitHub httpsgithub.comhitman20081DAGMod
-- IssuesBug Reports httpsgithub.comhitman20081DAGModissues
-- Contact Deadactiongaming@gmail.com
-
----
-
-## Recent Updates
-
-### v1.4.4-beta (October 2025) - Current Release
-- 11 new class abilities (3 Warrior, 4 Mage, 4 Rogue)
-- Dual ability system for Rogues
-- Custom textures and models for all abilities
-
-### v1.4.3-beta (October 2025)
-- Bone Dungeon structure generation
-- Enhanced consumables (Shadow Blend, Fortune Dust, Cooldown Elixir)
-- Custom dungeon loot tables
-
-### v1.4.2-beta (October 2025)
-- Bone Realm Boss System (Skeleton King hierarchy)
-- Locked treasure chests with keys
-
-### v1.4.0 (October 2025)
-- Rogue energy-based ability system
-- 15 consumable powders
-- 6 custom armor sets with synergies
-- 9 weapons and 9 shields
-
-### v1.3.0 (October 2025)
-- Level 1-50 progression system
-- 40 race-specific quests in 4 epic storylines
-- Quest level requirements
-
-See [CHANGELOG.md](link) for complete version history.
-
----
-
-Ready to begin your adventure Choose your race and class, master powerful abilities, explore dungeons, face epic bosses, and forge your legend in the world of DAGMod! Go to - [Races](<./RACES/OVERVIEW.md>)
+Ready to begin your adventure? Read the [Getting Started Guide](/getting_started) for your first steps in DAGMod!
